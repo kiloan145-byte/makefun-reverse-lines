@@ -1,3 +1,4 @@
+// First to pass: reverse the lines of a file
 import { readFileSync, writeSync } from "node:fs";
 
 // Reverse the lines of a file, byte for byte.
